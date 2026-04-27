@@ -1,0 +1,4 @@
+anthropic>=0.45.0
+smartsheet-python-sdk>=3.0.0
+slack-sdk>=3.27.0
+python-dotenv>=1.0.0
